@@ -1,4 +1,3 @@
-import React from 'react';
 import HeroSection from './components/HeroSection';
 import MemoryCard from './components/MemoryCard';
 import AudioPlayer from './components/AudioPlayer';
